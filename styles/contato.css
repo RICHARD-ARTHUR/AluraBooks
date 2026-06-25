@@ -1,0 +1,101 @@
+.contato{
+
+    margin-left: 1.5rem;
+    margin-right: 1.5rem;
+
+}
+
+.contato__titulo{
+
+    font-size: 18px;
+    font-weight: normal;
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: var(--cor-primaria);
+    /* background: var(--gradiente);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text; */
+
+
+
+}
+
+.contato__texto{
+
+    font-size: 16px;
+    font-weight: 350;
+    margin-bottom: 1.5rem;
+
+}
+
+.contato__input{
+
+    border: solid 1.5px black;
+    border-radius: 30px;
+    width: 90%;
+    padding: 1rem;
+    margin-bottom: 2rem;
+    
+}
+
+.contato__input::placeholder{
+
+    text-align: center;
+    font-family: var(--font-primaria);
+    font-size: 16px;
+    font-weight: 400;
+    /* background: url("./Vector.svg") no-repeat; 
+    margin: 1rem; */ /* não consegui pegar a imagem da pasta assests, então joguei ele para cá e deu certo (não consiguir descer o icone ksskksksks) */
+
+}
+
+@media screen and (min-width: 1024px) {
+
+.contato{ /* lembrar de verificar se coloquei o flex na div correta */
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.contato__titulo{
+
+    font-size: 24px;
+    font-weight: normal;
+    width: 60%;
+    margin-top: 3rem;
+    margin-bottom: 1.3rem;
+    margin-left: 8rem;
+
+}
+
+.contato__texto{
+
+    width: 70%;
+    margin-bottom: 3rem;
+    margin-left: 8rem;
+
+}
+
+
+.contato__input{
+
+    width: 35%;
+    margin: 2rem 8rem 2rem 0 ;
+
+
+}
+
+}
+
+@media screen and (min-width: 1728px) {
+
+.contato{
+
+    padding: 3rem 20vw;
+
+}
+
+}

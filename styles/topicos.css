@@ -1,0 +1,78 @@
+.topicos{
+
+    background: var(--gradiente); /* para qualquer cor degrade/gradiente funcionar, temos que usar a tag "background" e não a tag "background-color", caso ao contrario, não irá funcionar */
+    text-align: center; /* para centralizar os links */
+    padding: 2rem;
+
+}
+
+.topicos__titulo{
+
+    color: var(--branco);
+    font-weight: 300;
+    padding: 1.5rem 0 1rem 0;
+
+}
+
+.topicos__lista{
+
+    display: flex;
+    flex-wrap: wrap; /* antes com todos os itens flex estavam em row, acabava que eles vazavam do elemento pai, mas com o "flex-wrap", fazemos com que tenha uma quebra de linha no final da linha (um break) e o elemento que iria transbordar vai para linha de baixo */
+    justify-content: center; /* para centralizar os itens flex */
+
+}
+
+.topicos__link{
+
+    text-decoration: none;
+
+}
+
+.topicos__li{
+
+    color: var(--branco);
+    background-color: var(--cor-primaria);
+    padding: 0.8rem;
+    margin: 0.5rem;
+    font-weight: bold;
+    font-size: 12px;
+    text-decoration: none;
+
+}
+
+@media screen and (min-width: 1024px){
+
+.topicos__titulo{
+
+    font-size: 24px;
+    padding-top: 2rem;
+    margin-bottom: 2.5rem;
+
+}
+
+.topicos__li{
+
+    padding: 2rem;
+    margin-bottom: 2rem;
+
+}
+
+.topicos__link{
+
+    font-size: 24px;
+    font-weight: bold;
+    /* padding: 5rem; */
+
+}
+
+}
+
+@media screen and (min-width: 1728px){
+
+.topicos{
+
+    padding: 1rem 25vw;
+
+}
+
+}

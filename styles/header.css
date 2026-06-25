@@ -1,0 +1,272 @@
+
+.cabecalho{
+
+    background-color: #FFDEAD;
+    display: flex; /* quando usamos o display flex transformamos todos os elementos, que estão no lelemento pai, em itens flex e assim podemos aplicar propriedades flex neles*/
+    justify-content: space-between;
+    align-items: center;
+    position: relative; /* essa tag permite que você defina outros atributos com possições como: direita, esquerda, cima e baixo */ 
+
+}
+
+.cabecalho__container__menu-hamburger{
+
+    height: 2rem;
+    width: 2rem;
+    background-image: url("../asets/img/Menu.svg"); /* usamos dois "..", pois assim a maquina procurar também fora da pasta "styles", para achar a imagem */
+    display: inline-block;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 1rem;
+
+
+}
+
+.container{
+
+    display: flex; 
+    align-items: center;
+
+}
+
+.container__imagem{
+
+    padding: 0.7rem;
+
+}
+
+.cabecalho__container__botao-menu{
+
+    display: none; /* aqui fizemos o checkbox não aparecer na tela*/
+
+}
+
+.cabecalho__container__botao-menu:checked~.cabecalho__container__lista{ /* aqui usamos a pseudo clase ":checked", que a obtem a informação se nosso checkbox foi preenchido ou não e com "~.class" vinculamos nosso primeira classe selecionada à outra */
+
+    display: block; /* logo: se a checkbox estiver vazia, o display manterá o valor "none" que definimos anteriomente no css, mas se ela estiver preencida, o display passará à ter o valor "block" que devinimos agora */
+
+
+}
+
+.cabecalho__container__botao-menu:checked~.container__label>.cabecalho__container__menu-hamburger{
+    /* O que o "~" faz: ele procura algum outro elemento que venha em sequencia ao elemento selecionado anteriomente (".cabecalho__container__botao-menu"), selecionado pela classe que vem após ele (exemplo: ".container__label")*/
+    /* O que o ">" faz: ele busca por algo que está dentro desse elemento, selecionado pela classe que vem após ele (exemplo: ".cabecalho__container__menu-hamburger") */
+
+    background-image: url("../asets/img/menu_branco.svg");
+
+}
+
+.cabecalho__container__botao-menu:checked~.container__label{
+
+    background: var(--gradiente);
+
+}
+
+.cabecalho__container__lista{
+
+    display: none; /* aqui fazemos com que a lista não apareça na tela e nçao ocupe espaço */
+    position: absolute; /* permite que você movimente o seu elemente de acordo com o elemento pai ou elemento anterior que teve a possição inicial definada deiferente da possição padrão que seria "estatic" */
+    top: 100%; /* aqui, graças á variavel "position" que definimos em nosso cabeçalho e aqui, fomos capazes de colocar o top como 100% o que faz com que o a nossa lista tenha um espaçamento superior de igual à 100% do tamanho do cabeçario do mesmo */
+
+}
+
+.container__texto{
+
+    display: none;
+
+}
+
+
+
+.cabecalho__container__lista, .cabecalho__container__lista__li{
+
+    background-color: var(--branco);
+    padding: 0.9rem;
+    margin-right: 4.5rem; /* aqui eu poderia ter usado "width: 60vh;" como foi feitp no curso, mas como fiz antes de ver à aula e funcionou, vou deixar assim */
+    
+
+} 
+
+
+.cabecalho__container__lista__li__link{
+
+    text-decoration: none; /* para tirar o sublinhado do texto */
+    color: var(--background-color);
+    font-family: var(--font-primaria);
+    font-size: 1rem;
+    font-weight: normal;
+    text-transform: uppercase; /* aqui fazemos com que o css automaticamente transforme os textos dessa classe em texto de letras maiusculas se esquecermos de colocar assim no html */
+
+
+}
+
+.cabecalho__container__lista__titulo{ /* tive que colocar fora de ordem para que a cor correta fosse aplicada */
+
+    color: var(--cor-primaria);
+    font-family: var(--font-primaria);
+    font-weight: bold;
+    font-size: 1rem;
+
+}
+
+/* .cabecalho__container__lista__li__link{
+
+    background-color: var(--gradiente); 
+    -webkit-background-clip: text; * usamos os "-web-kit-", pois alguns navegadores funcionam de formas diferentes e assim podemos ajustar nosso site à eles *
+    -webkit-text-fill-color: transparent; 
+    background-clip: text; * usamos essa tag para que o background color seja aplicado ao texto, já que ele não se aplica naturalmente *
+
+
+} */ 
+
+.cabecalho__container__titulo{
+
+    display: none; /* colocamos o display none, pois não queriamos que o titulo aparecesse no layout mobile */
+
+}
+
+.cabecalho__opcoes {
+
+    display: none;
+
+}
+
+@media screen and (min-width: 1024px) { /* esse é um media querie, que usamos para o codigo se adaptar à outros tamanhos de tela, usamos o "@media" por padrão, o "screen" é um tipo de media querie e entre parentesses é a definição de largura que damos para o texto se adaptar */
+
+.cabecalho__container__menu-hamburger{
+
+    display: none;
+
+}
+
+.cabecalho__container__titulo, .cabecalho__container__titulo--negrito{
+
+    font-family: var(--font-secundaria);
+    font-size: 30px;
+    color: var(--preto);
+
+}
+
+.cabecalho__container__titulo{
+
+    font-weight: 350;
+    display: block; /* aqui colocamos o display block, pois a intenção era fazer o titulo aparecer no layout para tablet, ele não estava aparecendo antes por causa do none anterior */
+
+}
+
+.cabecalho__container__titulo--negrito{
+
+    font-weight: 700;
+
+}
+
+.cabecalho__opcoes{
+
+    display: flex; /* como aqui definimos como "display flex" os elementos irão aparecer, pois irão sobreescrever o "display none" */
+    
+}
+
+.cabecalho__opcoes__item{
+
+    padding: 2rem 1rem;
+    text-transform: uppercase;
+
+}
+
+.opcoes__link{
+
+    padding: 2rem 1rem;
+    text-decoration: none;
+    color: var(--preto);
+
+}
+
+.container__imagem--transparente{
+
+    display: none;
+
+}
+
+.opcoes__menu{
+
+    display: none; 
+
+}
+
+.opcoes__menu:checked ~ .cabecalho__container__lista{
+
+    display: block;
+    width: auto;
+
+}
+
+.opcoes__menu:checked~.opcoes__label>.cabecalho__opcoes__item{
+
+    background: var(--gradiente);
+    color: var(--branco);
+    
+
+}
+
+.cabecalho__container__lista__li__link{
+
+    padding: 1rem 2rem;
+
+}
+
+.cabecalho__container__lista__li__link:hover{
+
+    background: var(--gradiente);
+    color: var(--branco);
+
+}
+
+
+}
+
+@media screen and (min-width: 1728px){
+
+.cabecalho{
+
+    padding: 0 2rem;
+
+}
+
+.cabecalho__container__titulo{
+
+    margin-right: 1rem; 
+
+
+}
+
+
+.container__texto{
+
+    display: block;
+    color: var(--preto);
+
+}
+
+.cabecalho__opcoes{
+
+    margin-right: auto; /* o "auto" quando usado em um container flex, faz com que isso ocupe todo espaço que estiver sobrando */
+
+}
+
+.container__link{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    margin: 0 1rem;
+
+}
+
+.container__link--2{
+
+    margin-right: 3rem;
+
+}
+
+}

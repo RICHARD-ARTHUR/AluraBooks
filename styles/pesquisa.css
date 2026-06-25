@@ -1,0 +1,119 @@
+
+
+.pesquisa{
+
+    background: var(--gradiente); /* para qualquer cor degrade/gradiente funcionar, temos que usar a tag "background" e não a tag "background-color", caso ao contrario, não irá funcionar */
+    /* padding: 2rem; */
+    text-align: center;
+    padding-bottom: 2rem;
+    
+
+}
+
+.pesquisa__titulo{
+
+    padding-top: 2rem;
+    padding-bottom: 0.9rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+
+}
+
+.pesquisa__texto{
+
+    padding-left: 1rem;
+    padding-right: 1rem;
+    margin-bottom: 2rem;
+
+
+}
+
+.container-flex{
+
+    display: flex;
+    justify-content: center;
+    
+
+}
+
+.pesquisa__botao{
+
+    display: flex;
+    /* justify-content: center; */
+    text-align: center;
+    color: var(--branco);
+    background: transparent;
+    width: 90%;
+    padding: 0.5rem 0rem;
+    border: 2px solid var(--branco); /* para definir a borda sempre precisamos de trés valores, sendo eles: "grossura" (px), tipo (nesse caso "solid") e a cor */
+    border-radius: 50px;
+    font-size: 1rem;
+ 
+
+}
+
+.pesquisa__botao::placeholder{
+
+    font-family: var(--font-primaria);
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: var(--branco);
+    text-align: center;
+    background-image: url("../asets/img/Pesquisa.svg"); /* podemos fazer dessa forma, é mais pratico */
+    background-repeat: no-repeat;
+    background-position: 1rem; /* arrumamos a posição do fundo */
+    padding-bottom: 1rem;
+
+}
+
+/* .pesquisa__botao__imagem{
+
+
+
+} */
+
+@media screen and (min-width: 1024px) {
+
+.pesquisa__titulo{
+
+    font-size: 36px;
+    font-weight: bold;
+
+}
+
+.pesquisa__botao{
+
+    width: 45%;
+    padding: 1rem;
+    font-size: 16px;
+}
+
+.pesquisa__botao::placeholder{ /* utilizamos esse tag e o "background-position" para repocionar lupa(background) */
+
+    background-position: 4rem;
+
+}
+
+}
+
+@media screen and (min-width: 1728px) {
+
+.pesquisa{
+
+    padding: 5rem 0;
+
+}
+
+.pesquisa__botao{ 
+ 
+    width: 35%;
+
+}
+
+.pesquisa__botao::placeholder{
+
+    background-position: 8rem;
+
+}
+
+}

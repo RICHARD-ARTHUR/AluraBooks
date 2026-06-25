@@ -1,0 +1,298 @@
+.carrosel__titulo{
+
+    color: var(--cor-primaria);
+    background-color: var(--branco);
+    text-align: center;
+    text-transform: uppercase; /* apenas para previnir */
+    padding: 1.2rem;
+    font-family: var(--font-primaria);
+    font-size: 1rem;
+    font-weight: bold;
+
+}
+
+.swiper-pagination{
+
+    position: initial; /* utilizamos para que a pagination ficasse acima das imagens e não abaixo como essa antes */
+    padding: 0.5rem 0.2rem;
+    margin: 1rem 0 1rem 0;
+
+}
+
+.swiper-slide img{
+
+    width: 100%;
+
+}
+
+.swiper-button-prev, .swiper-button-next { /* podemos selecionar duas clases ao mesmo tempo para modificar no css */
+
+    display: none; /* aqui fizemos com que as setas(botões) desaparecessem, pois elas não são necessarias no mobile */
+
+}
+
+.carrosel__sugestao{
+
+    background-color: var(--cor-sugestao);
+    color: var(--branco);
+    box-shadow: 0px 4px 4px rgb( 0, 0, 0, 0.25); /* para colocar uma sombra abaixo da margen do elemento */
+    border-radius: 10px;
+    padding: 1rem;
+    margin: 2rem 1rem 2rem 1rem;
+    font-family: var(--font-primaria);
+
+
+}
+
+.carrosel__sugestao__descricao{
+
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.descricao__texto-laranja{
+
+    color: var(--cor-primaria);
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 0.6rem;
+
+}
+
+.descricao__titulo{
+
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    margin-right: 1rem;
+
+}
+
+.descricao__texto{
+
+    font-size: 0.8rem;
+    font-weight: 400;
+    margin-bottom: 0.8rem;
+
+}
+
+.descricao__imagem{
+
+    width: 122px;
+    margin-bottom: 1.9rem;
+    margin-left: 0.8rem;
+
+}
+
+.botoes{
+
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.list-button{
+
+    margin-right: 1rem;
+
+}
+
+.carrosel__sugestao__div__botao{
+
+    background-color: var(--cor-primaria);
+    padding: 1rem;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+
+}
+
+/* .carrosel__mais-vendidos{
+
+
+} */
+
+.carrosel__mais-vendidos__titulo{
+
+    background-color: var(--branco);
+    color: var(--cor-primaria);
+    text-align: center;
+    font-weight: bold;
+    padding: 1rem;
+
+}
+
+.carrosel__mais-vendidos__autora{
+
+    background-color: var(--cor-sugestao);
+    padding: 1rem;
+    margin: 2rem 1rem 3rem 1rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 4px rgb(0, 0, 0, 0.25);
+
+}
+
+.carrosel__mais-vendidos__autora__descricao{
+
+    display: flex;
+
+}
+
+.carrosel__mais-vendidos__autora__descricao__coluna1__imagem{
+
+    margin-bottom: 0.5rem;
+
+}
+
+.carrosel__mais-vendidos__autora__descricao__coluna1__h3{
+
+    color: var(--cor-primaria);
+    font-weight: bold;
+    font-size: 1rem;
+    width: fit-content; /* coloquei para o bloco em que o texto estava seja exatamente do tamanho do texto */
+    margin-bottom: 0.5rem;
+    text-shadow: 0 4px 4px rgb( 0, 0, 0, 0.7); /* aqui ao em vez da sombra pegar em toda o bloco, ela vai estar à baixo apenas das letras */
+
+}
+
+.carrosel__mais-vendidos__autora__descricao__coluna1__h2{
+
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 0.8rem;
+
+}
+
+.carrosel__mais-vendidos__autora__descricao__imagem{
+
+    width: 141px;
+    height: 146px;
+    margin-left: 0.5rem;
+    margin-bottom: 3rem;
+
+}
+
+.carrosel__mais-vendidos__autora__botoes{
+
+    display: flex;
+    justify-content: space-between;
+
+}
+
+
+
+.carrosel__mais-vendidos__autora__botoes__a{
+
+    background-color: var(--cor-primaria);
+    width: 110px;
+    text-align: center;
+    padding: 1rem;
+    font-weight: bold;
+    text-decoration: none;
+
+}
+
+@media screen and (min-width: 1024px){
+
+.carrosel__titulo{
+
+    font-size: 26px;
+    font-weight: bold;
+
+}
+
+.swiper-pagination{
+
+    margin: 2rem 0 3rem 0;
+
+}
+
+.swiper{
+
+    width: 60%;
+    
+}
+
+/* .swiper-button-next, .swiper-button-prev{
+
+    display: block;
+    top: 100%;
+
+} */
+
+.carrosel__sugestao, .carrosel__mais-vendidos__autora{ /* colocamos duas classes de divs diferentes, pois iriamos fazer a mesma estilização nelas */
+
+    width: 40%;
+    margin: 4rem auto; /* usamos essa tag para centralizar nos elementos, o "4rem" é a margem de baixo e de cima e "auto" faz com que a direita e a esquerda tenham o mesmo tamhanho  */
+    
+}
+
+}
+
+@media screen and (min-width: 1728px){
+
+.carrosel__container{
+
+    display: flex;
+    margin: 0 20vw 3rem 20vw;
+    align-items: center;
+
+}
+
+.swiper-pagination{
+
+    margin: 1rem 0 2rem 0;
+
+}
+
+.swiper{
+
+    width: 50%;
+
+}
+
+.swiper-slide{
+
+    margin: 0 0 0 0.8rem;
+
+}
+.swiper-slide img{
+
+    width: 80%;
+
+}
+
+.carrosel__sugestao, .carrosel__mais-vendidos__autora{
+
+    margin: 7.8rem 0 4rem 4rem;
+
+}
+
+.descricao__texto-laranja{
+
+    font-size: 22px;
+    margin-bottom: 1rem;
+
+}
+
+.descricao__titulo{
+
+    margin-bottom: 1rem;
+
+}
+
+.descricao__texto{
+
+    font-size: 16px;
+    margin-bottom: 2rem;
+
+}
+
+.descricao__imagem{
+
+    margin-left: 3rem;
+
+}
+
+}

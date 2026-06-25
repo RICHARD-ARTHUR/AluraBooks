@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+    <head>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Alura Books</title>
+        <link rel="stylesheet" href="./styles/reset.css">
+        <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css" />
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" /> <!-- pegamos esse link no swiper para colocar o carrosel em nosso site, junto com esse link tem também uma linha de script que deve ser colocada depois de todos os elementos e acima da tag de fechamento do body -->
+        <link rel="stylesheet" href="./styles/style.css">
+        <style> @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap'); </style>
+
+    </head> 
+
+    <body>
+    
+        <header class="cabecalho">
+
+            <div class="cabecalho__container container">
+
+                
+                <input type="checkbox" id="menu" class="cabecalho__container__botao-menu"> <!-- criamos um input que pega as informações que o usuario coloca no site e definimos seu type como check box, que vai coletar se o usuario clicou ou não no botão -->
+                <label for="menu" class="container__label"> <!-- o label irá associar todos os elementos que estiverem dentro dele à outro elemento com o mesmo id definido no "for=", nesse caso ele associa esses elementos ao input que demos o id usando o "for" dentro da tag label -->
+                <span class="cabecalho__container__menu-hamburger"></span> <!-- vamos colocar como "span", pois um elemento "img" se mantem estatico e queremos que nosso menu tenha um fundo que possa interagir com um ":hover" -->
+                </label>
+
+                <ul class="cabecalho__container__lista"> <!-- criamos uma lista que irá aparecer quando cricamos no botão menu -->
+
+                    <li class="cabecalho__container__lista__li cabecalho__container__lista__titulo">
+                        <a href="#" class="cabecalho__container__lista__li__link cabecalho__container__lista__titulo">CATEGORIAS</a> <!-- colocamos o texto entre uma tag ancora, pois possivelmente em um futuro essa texto será usado oara direcionar o usuario para outra pagina -->
+                    </li>
+                    
+                    <li class="cabecalho__container__lista__li">
+                        <a href="#" class="cabecalho__container__lista__li__link">PROGAMAÇÃO</a>
+                    </li>
+
+                    <li class="cabecalho__container__lista__li">
+                        <a href="#" class="cabecalho__container__lista__li__link">FRONT-END</a>
+                    </li>
+
+                    <li class="cabecalho__container__lista__li">
+                        <a href="#" class="cabecalho__container__lista__li__link">INFRAESTRUTURA</a>
+                    </li>
+
+                    <li class="cabecalho__container__lista__li">
+                        <a href="#" class="cabecalho__container__lista__li__link">BUSINESS</a>
+                    </li>
+
+                    <li class="cabecalho__container__lista__li">
+                        <a href="#" class="cabecalho__container__lista__li__link">DESIGN & UX</a>
+                    </li>
+
+                </ul>
+
+                <a><img src="./asets/img/Logo.svg" alt="logo" class="container__imagem">  </a>
+
+                <h1 class="cabecalho__container__titulo"> <b class="cabecalho__container__titulo--negrito">Alura </b> Books </h1>
+                
+            </div>
+
+            <ul class="cabecalho__opcoes">
+
+                <input type="checkbox" id="opcoes" class="opcoes__menu">
+                <label for="opcoes" class="opcoes__label">
+                    <li class="cabecalho__opcoes__item opcoes__link"> CATEGORIAS </li>
+                </label>
+
+                <ul class="cabecalho__container__lista"> <!-- criamos uma lista que irá aparecer quando cricamos no botão menu -->
+
+                    <li class="cabecalho__container__lista__li">
+                        <a href="#" class="cabecalho__container__lista__li__link">PROGAMAÇÃO</a>
+                    </li>
+
+                    <li class="cabecalho__container__lista__li">
+                        <a href="#" class="cabecalho__container__lista__li__link">FRONT-END</a>
+                    </li>
+
+                    <li class="cabecalho__container__lista__li">
+                        <a href="#" class="cabecalho__container__lista__li__link">INFRAESTRUTURA</a>
+                    </li>
+
+                    <li class="cabecalho__container__lista__li">
+                        <a href="#" class="cabecalho__container__lista__li__link">BUSINESS</a>
+                    </li>
+
+                    <li class="cabecalho__container__lista__li">
+                        <a href="#" class="cabecalho__container__lista__li__link">DESIGN & UX</a>
+                    </li>
+
+                </ul>
+
+                <li class="cabecalho__opcoes__item">
+                    <a href="#" class="opcoes__link"> FAVORITOS </a>
+                </li>
+
+                <li class="cabecalho__opcoes__item">
+                    <a href="#" class="opcoes__link"> MINHA ESTANTE </a>
+                </li>
+
+            </ul>
+
+            <div class="container">
+
+                <a href="#">
+                    <img src="./asets/img/Favoritos.png" alt="Favoritos" class="container__imagem, container__imagem--transparente">
+                </a> <!-- colocamos outra classe na imagem de favorito para que possamos fazer-la desaparecer no layout de tablet -->
+                
+                <a href="#" class="container__link">
+                    <img src="./asets/img/Sacola.png" alt="Minhas compras" class="container__imagem">
+                    <p class="container__texto"> Minha Sacola </p>
+                </a>
+
+                <a href="#" class="container__link container__link--2">
+                    <img src="./asets/img/Usuario.png" alt="Usuario" class="container__imagem">
+                    <p class="container__texto"> Meu Perfil </p>
+                </a>
+
+            </div>
+
+        </header>
+
+        <main>
+
+            <section class="pesquisa">
+
+                <h1 class="pesquisa__titulo">Já sabe por onde começar?</h1>
+                <p class="pesquisa__texto">Encontre em nossa estante o que precisa para seu desenvolvimento!</p>
+
+                <div class="container-flex">
+                <input type="search" placeholder="Qual será sua próxima leitura???" class="pesquisa__botao"> <!-- esse input é do tipo pesquisa (search), o "placeholder" é o texto que irá aparecer no botão, serve para guiar o usuario e ele desaparece assim que é digitado algo no campo -->
+                </div>
+
+            </section>
+
+            <section class="carrosel">
+
+                <h1 class="carrosel__titulo">ÚLTIMOS LANÇAMENTOS</h1>
+
+                <div class="carrosel__container">
+
+                    <!-- Slider main container -->
+                    <div class="swiper">
+
+                        <!-- If we need pagination -->
+                        <div class="swiper-pagination"> <!-- essa div é para criar aquelas bolinhas acima das imagens do livro, para auxilizar o usuario na navegação --> </div> 
+
+                        <!-- Additional required wrapper -->
+                
+                        <div class="swiper-wrapper">
+                            <!-- Slides -->
+                            <div class="swiper-slide"><img src="./asets/img/Angular.svg" alt=""></div>
+                            <div class="swiper-slide"><img src="./asets/img/Acessibilidade.svg" alt=""></div>
+                            <div class="swiper-slide"><img src="./asets/img/ApacheKafka.svg" alt=""></div>
+                            <div class="swiper-slide"><img src="./asets/img/Arquitetura.svg" alt=""></div>
+                            <div class="swiper-slide"><img src="./asets/img/Construct2.svg" alt=""></div>
+                            <div class="swiper-slide"><img src="./asets/img/Gestão.svg" alt=""></div>
+                            <div class="swiper-slide"><img src="./asets/img/Gestão2.svg" alt=""></div>
+                            <div class="swiper-slide"><img src="./asets/img/Guia Front-end.svg" alt=""></div>
+                            <div class="swiper-slide"><img src="./asets/img/Javascript.svg" alt=""></div>
+                            <div class="swiper-slide"><img src="./asets/img/Liderança.svg" alt=""></div>
+                            <div class="swiper-slide"><img src="./asets/img/MEAN.svg" alt=""></div>
+                            <div class="swiper-slide"><img src="./asets/img/MetricasAgeis.svg" alt=""></div>
+                            <div class="swiper-slide"><img src="./asets/img/Nodejs.svg" alt=""></div>
+                            <div class="swiper-slide"><img src="./asets/img/Portugol.svg" alt=""></div>
+                            <div class="swiper-slide"><img src="./asets/img/ReactNative.svg" alt=""></div>
+                            <div class="swiper-slide"><img src="./asets/img/Tuning.svg" alt=""></div>
+                            <div class="swiper-slide"><img src="./asets/img/UX.svg" alt=""></div>                    
+
+                        ...
+                        </div>
+                
+
+                        <!-- If we need navigation buttons -->
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-button-next"></div>
+
+                        <!-- If we need scrollbar
+                        <div class="swiper-scrollbar"></div> --> <!-- coloquei como comentario para tirar a scrollbar ao em vez de apagar, pois assim quando eu revisitar o projeto, saberei como fazer para ela desaparecer -->
+
+                    </div>
+
+                    <div class="carrosel__sugestao">
+
+                        <div class="carrosel__sugestao__descricao"> <!-- criamos esse tanto de "divs" para que posamos aplicar o display flex e seguir o figma -->
+
+                            <div class="descricao"> <!-- essa div irá se tornar uma linha em nosso layout, mas... -->
+
+                                <h3 class="descricao__texto-laranja">Talvez você também se interesse por...</h3>
+                                <h2 class="descricao__titulo">Angular 11 e Firebase</h2>
+                                <p class="descricao__texto">Construindo uma aplicação integrada com a plataforma do Google.</p>
+
+                            </div>
+
+                            <img src="./asets/img/Angular.png" class="descricao__imagem"> <!-- para isso devemos deixar a imagem do lado de fora, assim ao em vez dela se possicionar em baixo dosw textos ela se ficar ao lado (em linha) -->
+                
+
+                        </div>
+
+                        <div class="botoes">
+
+                            <ul>
+
+                                <il class="list-button"><img src="./asets/img/Favoritos.png" alt="" class="descricao__icone"></il>
+                                <il class="list-button"><img src="./asets/img/Sacola.png" alt="" class="descricao__icone"></il>
+
+                            </ul>
+
+                            <a class="carrosel__sugestao__div__botao" href="#">Saiba mais</a>
+
+                        </div>
+
+                        
+
+                    </div>
+                </div>
+            </section>
+
+            <section class="carrosel__mais-vendidos">
+            
+                <h3 class="carrosel__mais-vendidos__titulo"> MAIS VENDIDOS </h3>
+                
+                <div class="carrosel__container">
+
+                    <!-- Slider main container -->
+                    <div class="swiper">
+
+                    <!-- If we need pagination -->
+                    <div class="swiper-pagination"> <!-- essa div é para criar aquelas bolinhas acima das imagens do livro, para auxilizar o usuario na navegação -->
+
+
+
+                    </div> 
+
+                    <!-- Additional required wrapper -->
+                    <div class="swiper-wrapper">
+                        <!-- Slides -->
+                        <div class="swiper-slide"><img src="./asets/img/Angular.svg" alt=""></div>
+                        <div class="swiper-slide"><img src="./asets/img/Acessibilidade.svg" alt=""></div>           
+                        <div class="swiper-slide"><img src="./asets/img/Gestão.svg" alt=""></div>
+                        <div class="swiper-slide"><img src="./asets/img/Gestão2.svg" alt=""></div>
+                        <div class="swiper-slide"><img src="./asets/img/Portugol.svg" alt=""></div>
+                        <div class="swiper-slide"><img src="./asets/img/ReactNative.svg" alt=""></div>
+                        <div class="swiper-slide"><img src="./asets/img/Tuning.svg" alt=""></div>
+                        <div class="swiper-slide"><img src="./asets/img/UX.svg" alt=""></div>                    
+
+                        ...
+                    </div>
+                
+
+                    <!-- If we need navigation buttons -->
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+
+                    <!-- If we need scrollbar
+                    <div class="swiper-scrollbar"></div> --> <!-- coloquei como comentario para tirar a scrollbar ao em vez de apagar, pois assim quando eu revisitar o projeto, saberei como fazer para ela desaparecer -->
+
+                    </div>
+
+                    <div class="carrosel__mais-vendidos__autora">
+                    
+                        <div class="carrosel__mais-vendidos__autora__descricao">
+
+                            <div class="carrosel__mais-vendidos__autora__descricao__coluna1">
+                                
+                                <img src="./asets/img/Estrelinhas.png" class="carrosel__mais-vendidos__autora__descricao__coluna1__imagem">
+
+                                <h3 class="carrosel__mais-vendidos__autora__descricao__coluna1__h3"> Autora do Mês </h3>
+
+                                <h2 class="carrosel__mais-vendidos__autora__descricao__coluna1__h2"> Juliana Agarikov </h2>
+
+                                <p class="carrosel__mais-vendidos__autora__descricao__coluna1__texto"> Analista de sistemas e escritora, Juliana é especialista em Front-End. </p>
+                            
+                            </div>
+
+                                <img src="./asets/img/Perfil-escritora 1.png" class="carrosel__mais-vendidos__autora__descricao__imagem">
+
+                        </div>
+
+
+                        <div class="carrosel__mais-vendidos__autora__botoes">
+
+                            <ul>
+
+                                <il class="list-button"><img src="./asets/img/Favoritos.png"></il>
+                                <il class="list-button"><img src="./asets/img/Sacola.png"></il>
+
+                            </ul>
+
+                            <a class="carrosel__mais-vendidos__autora__botoes__a" href="#">Saiba Mais</a>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="topicos">
+
+                <h2 class="topicos__titulo"> TÓPICOS VISITADOS RECENTEMENTE <h2>
+
+                <ul class="topicos__lista"> <!-- uma lista para colocar os topicos -->
+
+                    <li class="topicos__li">
+                        <a href="" class="topicos__link"> Android </a>
+                    </li>
+
+                    <li class="topicos__li">
+                        <a href="" class="topicos__link"> Marketing Digital </a>
+                    </li>
+                    
+                    <li class="topicos__li">
+                        <a href="" class="topicos__link"> Agile </a>
+                    </li>
+
+                    <li class="topicos__li">
+                        <a href="" class="topicos__link"> Startups </a>
+                    </li>
+
+                    <li class="topicos__li">
+                        <a href="" class="topicos__link"> HTML & CSS </a>
+                    </li>
+
+                    <li class="topicos__li">
+                        <a href="" class="topicos__link"> Python </a>
+                    </li>
+
+                    <li class="topicos__li">
+                        <a href="" class="topicos__link"> OO </a>
+                    </li>
+
+                    <li class="topicos__li">
+                        <a href="" class="topicos__link"> Java </a>
+                    </li>
+
+
+
+                </ul>
+
+            </section>
+
+            <section class="contato">
+
+                
+                <div class="contato__descricao"> <!-- Fizemos essa div, pois vamos ter que usar o o "flexbox" para o layout do tablet -->
+
+                    <h2 class="contato__titulo"> Fique por dentro das novidades! </h2>
+                    <p class="contato__texto"> Atualizações de e-books, novos livros, promoções e outros. </p>
+
+                </div>
+
+                <input type="email" placeholder="Cadastre seu e-mail" class="contato__input">
+
+            </section>
+
+
+        </main>
+
+        <hr/> <!-- essa tag serve como quebra de linha e cria uma um grande risco, que atravessa toda a tela e divide os topicos -->
+
+        <footer class="footer">
+
+            <h2 class="footer__titulo"> Grupo Alura </h2>
+
+            <ul class="footer__list">
+
+                <li class="footer__list__title"> EDUCAÇAÕ </li>
+
+                <li class="footer__list--item">
+                    <img src="./asets/img/Caelum.svg" class="footer__list--item__image" alt="logo do Caelum">
+                    <a href="#" class="footer__list--item__link"> Caelum </a> 
+                </li>
+
+                <li class="footer__list--item">
+                    <img src="./asets/img/CasaDoCodigo.svg" class="footer__list--item__image" alt="logo da Casa do Código">
+                    <a href="#" class="footer__list--item__link"> Casa do Código </a> 
+                </li>
+
+            </ul>
+
+            <ul class="footer__list">
+
+                <li class="footer__list__title"> EDUCAÇÃO ONLINE </li>
+
+                <li class="footer__list--item">
+                    <img src="./asets/img/Alura.svg" class="footer__list--item__image" alt="logo da Alura">
+                    <a href="#" class="footer__list--item__link"> Alura </a> 
+                </li>
+
+                <li class="footer__list--item">
+                    <img src="./asets/img/AluraEmpresas.svg" class="footer__list--item__image" alt="logo da Alura para Empresas">
+                    <a href="#" class="footer__list--item__link"> Alura Para Empresas </a> 
+                </li>
+
+                <li class="footer__list--item">
+                    <img src="./asets/img/AluraLatam.svg" class="footer__list--item__image" alt="logo da Alura LATAM">
+                    <a href="#" class="footer__list--item__link"> Alura LATAM </a> 
+                </li>
+
+                <li class="footer__list--item">
+                    <img src="./asets/img/AluraStart.svg" class="footer__list--item__image" alt="logo da Alura Smart">
+                    <a href="#" class="footer__list--item__link"> Alura Smart </a> 
+                </li>
+
+                <li class="footer__list--item">
+                    <img src="./asets/img/MusicDot.svg" class="footer__list--item__image" alt="logo do MusicaDot">
+                    <a href="#" class="footer__list--item__link"> MusicaDot </a> 
+                </li>
+
+                <li class="footer__list--item">
+                    <img src="./asets/img/AluraLingua.svg" class="footer__list--item__image" alt="logo da Alura Lingua">
+                    <a href="#" class="footer__list--item__link"> Alura Lingua </a> 
+                </li>
+
+                <li class="footer__list--item">
+                    <img src="./asets/img/PM3.svg" class="footer__list--item__image" alt="logo do PM3">
+                    <a href="#" class="footer__list--item__link"> PM3 </a> 
+                </li>
+
+            </ul>
+
+            <ul class="footer__list">
+
+                <li class="footer__list__title"> COMUNIDADE </li>
+
+                <li class="footer__list--item">
+                    <img src="./asets/img/Scuba.svg" class="footer__list--item__image" alt="logo do Scuba Dev">
+                    <a href="#" class="footer__list--item__link"> Scuba Dev </a> 
+                </li>
+
+                <li class="footer__list--item">
+                    <img src="./asets/img/Layers.svg" class="footer__list--item__image" alt="logo da Layers ponto Tech">
+                    <a href="#" class="footer__list--item__link"> Layers ponto Tech </a> 
+                </li>
+
+                <li class="footer__list--item">
+                    <img src="./asets/img/LikeABoss.svg" class="footer__list--item__image" alt="logo do Like a Boss">
+                    <a href="#" class="footer__list--item__link"> Like a Boss </a> 
+                </li>
+
+                <li class="footer__list--item">
+                    <img src="./asets/img/CarreiraSemFronteira.svg" class="footer__list--item__image" alt="logo da Carreira sem Fronteiras">
+                    <a href="#" class="footer__list--item__link"> Carreira sem Fronteiras </a> 
+                </li>
+
+                <li class="footer__list--item">
+                    <img src="./asets/img/HipstersJobs.svg" class="footer__list--item__image" alt="logo do Hipsters ponto Jobs">
+                    <a href="#" class="footer__list--item__link"> Hipsters ponto Jobs </a> 
+                </li>
+
+                <li class="footer__list--item">
+                    <img src="./asets/img/GUJ.svg" class="footer__list--item__image" alt="logo do GUJ">
+                    <a href="#" class="footer__list--item__link"> GUJ </a> 
+                </li>
+
+            </ul>
+
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script> <!-- pegamos esse script no swiper, sempre devemos colocar ele por ultimo, depois de todos os elementos, antes da tag de fechamento do body -->
+         
+        <!-- pegamos a tag abaixo no swiper, aqui vai fazer a função do movimento quando clicamos na seta do carrosel -->
+        <script>
+
+            const swiper = new Swiper('.swiper', { 
+
+            spaceBetween: 10, /* espaço entre os elementos */
+            slidesPerView: 3, /* aqui configuramos a quantidades de imagens que irão aparecer ao mesmo tempo no carrosel */
+             
+            pagination: { /* pegamos no site "swiperjs" */
+                el: '.swiper-pagination',
+                type: 'bullets',
+            },
+
+
+            });
+
+        </script>   
+
+    </body>
+
+</html>

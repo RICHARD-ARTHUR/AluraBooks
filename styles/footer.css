@@ -1,0 +1,95 @@
+hr{
+
+    margin-bottom: 0rem;
+
+}
+
+.footer__titulo{
+
+    padding-top: 1rem;
+    padding-bottom: 1.5rem;
+    padding-left: 1.5rem;
+
+}
+
+.footer__list{
+
+    display: none; /* colocamos como "display: none;", pois não queriamos que aparecesse a lista no mobile */
+
+}
+
+@media screen and (min-width: 1024px){
+
+hr{
+
+    margin-bottom: 3rem;
+
+}
+
+
+.footer{
+
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.footer__titulo{
+
+    font-size: 24px;
+
+}
+
+.footer__list{
+
+    display: block;
+
+}
+
+.footer__list__title{
+
+    font-size: 0.8rem;
+    margin: 1rem 0;
+
+}
+
+.footer__list--item{
+
+    display: flex; /* transformamos os "list--item" em flexBox também para poder alinhar a imagem e o texto */
+    align-items: center;
+
+}
+
+.footer__list--item__image{
+
+    margin: 0.5rem 0 0.5rem 0;
+
+}
+
+.footer__list--item__link{
+
+    color: #fcefa8;
+    text-decoration: none;
+    margin-left: 0.5rem;
+
+
+}
+
+}
+
+@media screen and (min-width: 1728px){
+
+.footer{
+
+    margin-bottom: 3rem;
+
+}
+
+.footer__list{
+
+    padding-left: 1rem;
+    border-left: 1px solid gray;
+
+}
+
+}
